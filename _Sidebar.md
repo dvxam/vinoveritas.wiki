@@ -12,5 +12,5 @@
 ---
 
 - [Documentation en ligne](https://dvxam.github.io/vinoveritas/)
+- [Rapport complet en ligne](https://dvxam.github.io/vinoveritas/rapport/)
 - [Rapport complet (PDF)](https://dvxam.github.io/vinoveritas/rapport.pdf)
-- [Rapport (HTML)](https://dvxam.github.io/vinoveritas/rapport.html)
