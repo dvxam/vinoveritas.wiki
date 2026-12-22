@@ -10,6 +10,7 @@
   - [Étape 5 — DC01 (Samba AD)](Etape-5-DC01)
   - [Étape 6 — FS01 (Samba)](Etape-6-FS01)
   - [Étape 7 — CLIENT01 (Ubuntu)](Etape-7-CLIENT01)
+  - [Mots de passe et accès](Mots-de-passe)
 - [Migration Linux](Migration-Linux)
 - [Commandes](Commandes)
 - [Rapport & CI](Rapport-et-CI)
